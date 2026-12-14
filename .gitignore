@@ -6,3 +6,16 @@ __pycache__/
 .ruff_cache/
 .coverage
 htmlcov/ 
+
+# Added in level-0 cleanup
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.log
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/

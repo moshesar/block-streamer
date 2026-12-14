@@ -22,7 +22,7 @@ git clone https://github.com/yourusername/block-streamer.git
 cd block-streamer
 
 # Create and edit the environment file for sensitive data
-touch .env
+cp .env.example .env
 
 # Add your API keys to .env:
 ALCHEMY_API_KEY=your_alchemy_key
